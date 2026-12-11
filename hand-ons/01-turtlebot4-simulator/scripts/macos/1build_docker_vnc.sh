@@ -11,7 +11,7 @@ fi
 
 printf 'Building the shared TurtleBot4 image...\n'
 docker build -f "$HANDON_DIR/Dockerfile.x11" -t turtlebot4:x11 "$HANDON_DIR"
-printf '\nBuilding the MacOS VNC image...\n'
+printf '\nBuilding the VNC-enabled image...\n'
 docker build -f "$HANDON_DIR/Dockerfile.vnc" -t turtlebot4:vnc "$HANDON_DIR"
 printf '\nBuild complete: turtlebot4:vnc\n'
 printf 'Next, choose the Gazebo GUI or headless + RViz2 option.\n'

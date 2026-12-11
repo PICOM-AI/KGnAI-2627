@@ -13,6 +13,7 @@ Welcome to the KGnAI course hands-on repository. Course material is released one
 
 - **Ubuntu:** [build image](hand-ons/01-turtlebot4-simulator/scripts/ubuntu/1build_docker_x11.sh) · [Gazebo GUI](hand-ons/01-turtlebot4-simulator/scripts/ubuntu/2bringup_docker_gui.sh) · [headless + RViz2](hand-ons/01-turtlebot4-simulator/scripts/ubuntu/2.1bringup_docker_headless.sh)
 - **macOS:** [build VNC images](hand-ons/01-turtlebot4-simulator/scripts/macos/1build_docker_vnc.sh) · [Gazebo GUI + VNC](hand-ons/01-turtlebot4-simulator/scripts/macos/2bringup_docker_vnc.sh) · [headless Gazebo + RViz2 + VNC](hand-ons/01-turtlebot4-simulator/scripts/macos/2.1bringup_docker_vnc_headless.sh)
+- **Windows (WSL 2):** [build VNC images](hand-ons/01-turtlebot4-simulator/scripts/windows/1build_docker_vnc.sh) · [Gazebo GUI + VNC](hand-ons/01-turtlebot4-simulator/scripts/windows/2bringup_docker_vnc.sh) · [headless Gazebo + RViz2 + VNC](hand-ons/01-turtlebot4-simulator/scripts/windows/2.1bringup_docker_vnc_headless.sh)
 
 Read the linked hand-on guide before running its scripts. It includes prerequisites, launch options, and troubleshooting notes.
 
@@ -30,6 +31,7 @@ hand-ons/
     └── scripts/
         ├── ubuntu/
         ├── macos/
+        ├── windows/
         └── container/
 ```
 

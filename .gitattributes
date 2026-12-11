@@ -1,0 +1,2 @@
+# Keep WSL Bash scripts Unix-formatted on Windows checkouts.
+*.sh text eol=lf
