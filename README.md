@@ -7,6 +7,7 @@ Welcome to the KGnAI course hands-on repository. Course material is released one
 | No. | Hand-on | Activities | Guide |
 | --- | --- | --- | --- |
 | 01 | TurtleBot4 simulator setup | Build the course image and choose Gazebo GUI or headless Gazebo with RViz2. | [Open hand-on 01](hand-ons/01-turtlebot4-simulator/README.md) |
+| 02 | Robotics foundations | Read sensors, inspect costmaps, navigate and explain an event with evidence. | [Open hand-on 02](hand-ons/02-robotics-foundations/README.md) |
 
 ## Quick links: hand-on 01
 

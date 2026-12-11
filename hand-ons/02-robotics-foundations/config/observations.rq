@@ -1,0 +1,12 @@
+PREFIX ex: <https://example.org/robot/>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+SELECT ?observation ?range ?frame ?stamp ?source
+WHERE {
+  ?observation a sosa:Observation ;
+      sosa:hasSimpleResult ?range ;
+      ex:frame ?frame ;
+      ex:simulationStamp ?stamp ;
+      ex:source ?source .
+  FILTER (?range < 2.0)
+}
+ORDER BY ?observation

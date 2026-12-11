@@ -1,0 +1,12 @@
+{
+  "origin": "synthetic worked example",
+  "topic": "/scan",
+  "stamp_sec": 12,
+  "stamp_nanosec": 500000000,
+  "frame": "scanner",
+  "beam_index": 0,
+  "range_m": 1.0,
+  "angle_rad": 0.0,
+  "x_m": 1.0,
+  "y_m": 0.0
+}
